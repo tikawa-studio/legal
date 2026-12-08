@@ -1,4 +1,4 @@
-# Wild Games — politiques de confidentialité
+# Tikawa Studio — politiques de confidentialité
 
 Contenu du dépôt public `legal` (GitHub Pages), qui héberge la politique de
 confidentialité de chaque jeu. Un dossier par jeu :
@@ -7,7 +7,7 @@ confidentialité de chaque jeu. Un dossier par jeu :
 - `wild-wings/conditions/index.html` : conditions d'utilisation de Wild Wings (français et anglais), dont Google Play demande le lien.
 
 Adresse de Wild Wings une fois le site en ligne :
-`https://tikawa-studio.github.io/legal/wild-wings/` (conditions : `.../wild-wings/conditions/`)
+`https://tikawa-studio.fr/legal/wild-wings/` (conditions : `.../wild-wings/conditions/`)
 
 La source de référence reste dans le dépôt du jeu : `docs/legal-site/`. Après chaque
 modification, recopie le dossier dans `legal` et pousse sur `main`.
